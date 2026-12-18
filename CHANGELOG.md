@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.6
+
+- Development and build dependencies moved to fixed releases: `brace-expansion` 5.1.6 (CVE-2026-102277), `cross-spawn` 7.1.2 (CVE-2026-137197, CVE-2026-137198), `glob` 14.0.9 (CVE-2026-137196), `minimatch` 11.0.18 (CVE-2026-118764, CVE-2026-140006).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 9).
+
 ## 1.0.3
 
 - Reuse the maintained `@stackline/crc-32@1.0.0` alias for development validation. Published runtime remains self-contained.

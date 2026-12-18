@@ -1,6 +1,6 @@
 {
   "name": "@stackline/png-chunks-extract",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Dependency-free PNG chunk extraction with bounded validation and CRC checks",
   "keywords": [
     "stackline",
@@ -121,5 +121,9 @@
     "publint": "0.3.24",
     "typescript": "7.0.2",
     "typescript-3-9": "npm:typescript@3.9.10"
+  },
+  "overrides": {
+    "glob@>=13.0.0 <14.0.0": "14.0.9",
+    "minimatch@>=10.0.0 <11.0.0": "11.0.18"
   }
 }
